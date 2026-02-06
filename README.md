@@ -85,7 +85,7 @@ Creates a new product.
 ### `GET /products/{id}`
 Fetch a product by ID.
 
-###Response
+### `Response`
 ```json
 {
   "id": "ELC1",
