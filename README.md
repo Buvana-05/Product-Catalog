@@ -88,6 +88,7 @@ Fetch a product by ID.
 ###Response
 ```json
 {
+  "id": "ELC1",
   "name": "Samsung TV",
   "description": "50 inch Smart TV",
   "price": 49999,
